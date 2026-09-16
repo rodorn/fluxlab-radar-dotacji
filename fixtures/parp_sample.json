@@ -1,0 +1,35 @@
+[
+  {
+    "program": "FENG 2021-2027 (PARP)",
+    "title": "Dofinansowanie dla startupów - Startup Booster Poland",
+    "region": "cała Polska",
+    "link": "https://www.parp.gov.pl/component/grants/grants/startup-booster",
+    "beneficiary_type": "MŚP",
+    "budget": "45 000 000 zł",
+    "start_date": "2026-09-05",
+    "end_date": "2026-10-05",
+    "status_source": "Nabór trwa"
+  },
+  {
+    "program": "FERS 2021-2027 (PARP)",
+    "title": "Akademia Menadżera MŚP - kompetencje kadry zarządzającej",
+    "region": "cała Polska",
+    "link": "https://www.parp.gov.pl/component/grants/grants/akademia-menadzera",
+    "beneficiary_type": "MŚP",
+    "budget": "60 000 000 zł",
+    "start_date": "2026-08-20",
+    "end_date": "2026-09-22",
+    "status_source": "Nabór trwa"
+  },
+  {
+    "program": "FEPW 2021-2027 (PARP)",
+    "title": "Platformy startowe dla nowych pomysłów - Polska Wschodnia",
+    "region": "Polska Wschodnia",
+    "link": "https://www.parp.gov.pl/component/grants/grants/platformy-startowe",
+    "beneficiary_type": "MŚP",
+    "budget": "110 000 000 zł",
+    "start_date": "2026-09-12",
+    "end_date": "2026-11-30",
+    "status_source": "Nabór trwa"
+  }
+]

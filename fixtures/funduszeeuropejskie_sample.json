@@ -1,0 +1,35 @@
+[
+  {
+    "program": "FENG 2021-2027",
+    "title": "Ścieżka SMART - Działanie 1.1 (nabór dla MŚP)",
+    "region": "cała Polska",
+    "link": "https://www.funduszeeuropejskie.gov.pl/nabory/11-sciezka-smart/",
+    "beneficiary_type": "MŚP",
+    "budget": "890 000 000 zł",
+    "start_date": "2026-09-01",
+    "end_date": "2026-10-30",
+    "status_source": "Ogłoszony"
+  },
+  {
+    "program": "FENG 2021-2027",
+    "title": "Kredyt ekologiczny - Działanie 3.1",
+    "region": "cała Polska",
+    "link": "https://www.funduszeeuropejskie.gov.pl/nabory/31-kredyt-ekologiczny/",
+    "beneficiary_type": "MŚP",
+    "budget": "660 000 000 zł",
+    "start_date": "2026-08-15",
+    "end_date": "2026-09-25",
+    "status_source": "Ogłoszony"
+  },
+  {
+    "program": "FEnIKS 2021-2027",
+    "title": "Efektywność energetyczna w przedsiębiorstwach - Działanie 1.1",
+    "region": "cała Polska",
+    "link": "https://www.funduszeeuropejskie.gov.pl/nabory/11-efektywnosc-energetyczna/",
+    "beneficiary_type": "duże",
+    "budget": "300 000 000 zł",
+    "start_date": "2026-09-10",
+    "end_date": "2026-12-15",
+    "status_source": "Ogłoszony"
+  }
+]
