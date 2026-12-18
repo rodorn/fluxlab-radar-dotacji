@@ -8,7 +8,7 @@ Ból, który rozwiązuje: przeoczony nabór = utracony klient. Kancelarie i firm
 dotacyjnego żyją z success-fee (3-10% dotacji rzędu 100 tys.-2 mln zł), a nabory są
 rozproszone po kilkunastu portalach FE/krajowych/regionalnych, część tylko w PDF.
 
-Projekt FluxLab ([fluxlab.pl](https://fluxlab.pl)).
+Projekt FluxLab ([fluxlab.pl/nabory-dotacji-oze](https://fluxlab.pl/nabory-dotacji-oze)).
 
 ## Co robi
 
